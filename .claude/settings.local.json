@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:8001/health\" -TimeoutSec 3; $r.StatusCode } catch { \"NOT_RUNNING\" })",
+      "PowerShell(Start-Process \"D:\\\\Dissertation projec-bits-final\\\\AI_Shopieee_Testing_Artifact.docx\")",
+      "PowerShell(cd \"D:\\\\Dissertation projec-bits-final\\\\backend\"; $env:PYTHONIOENCODING=\"utf-8\"; .\\\\venv311\\\\Scripts\\\\python.exe -m uvicorn main:app --host 0.0.0.0 --port 8001 2>&1 | Select-Object -Last 8)",
+      "Read(//c/Users/a2r0u/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/5eda6693-0ac9-47c8-9595-9db0601af8b9/afe2009c-d3a2-430c-acbe-a9531f6f0150/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"C:\\\\Users\\\\a2r0u\\\\Downloads\\\\Guidelines for preparation of WILP Project Report - 06.04.2022.pdf\" /tmp/guidelines_unpacked/)",
+      "Bash(pip install *)",
+      "Bash(python scripts/office/unpack.py \"C:\\\\Users\\\\a2r0u\\\\Downloads\\\\MidSem_Report_ArunKumarM_2024aa05876_v3.docx\" \"D:\\\\tmp\\\\midsem_unpacked\")",
+      "Bash(extract-text \"C:\\\\Users\\\\a2r0u\\\\Downloads\\\\MidSem_Report_ArunKumarM_2024aa05876_v3.docx\")",
+      "Bash(python -c ' *)",
+      "PowerShell(cd \"D:\\\\Dissertation projec-bits-final\\\\backend\"; Get-ChildItem ui_screenshots\\\\ | Sort-Object Name | Select-Object Name, @{N='KB';E={[math]::Round\\($_.Length/1KB,0\\)}} | Format-Table -AutoSize)",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:8001/api/v1/products\" -UseBasicParsing -TimeoutSec 5 2>&1; Write-Host \"Backend status: $\\($r.StatusCode\\)\"; $r2 = Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 5 2>&1; Write-Host \"Frontend status: $\\($r2.StatusCode\\)\")",
+      "Bash(env\")",
+      "PowerShell(& \"D:\\\\Dissertation projec-bits-final\\\\backend\\\\venv311\\\\Scripts\\\\python.exe\" --version)",
+      "mcp__Claude_in_Chrome__navigate",
+      "Bash(del \"D:\\\\Dissertation projec-bits-final\\\\generate_report.js\")",
+      "Bash(python3)"
+    ]
+  }
+}
